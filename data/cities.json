@@ -1,0 +1,16 @@
+{
+  "cities": [
+    {
+      "id": "ae75",
+      "cityName": "Getafe",
+      "country": "Spain",
+      "date": "2026-01-18T09:25:51.953Z",
+      "emoji": "🇪🇸",
+      "notes": "",
+      "position": {
+        "lat": "40.29628651711716",
+        "lng": "-3.7353515625000004"
+      }
+    }
+  ]
+}
